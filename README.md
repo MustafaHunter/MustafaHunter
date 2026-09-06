@@ -1,6 +1,6 @@
 # 💫 About Me:
 🎓 Graduated from Concordia University in Computer Science.</br>
-💻 Now pushing boundaries in software development and cybersecurity.</br>
+💻 Now pushing boundaries in software development.</br>
 
 
 
