@@ -1,3 +1,4 @@
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6B00&center=true&width=500&lines=Back+End+Developer;Full-Stack+Developer;Based+in+Montreal)
 # 💫 About Me:
 🎓 Graduated from Concordia University in Computer Science.</br>
 💻 Full-stack developer focused on clean architecture, performance, and user-centered applications.</br>
